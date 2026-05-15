@@ -1,0 +1,16 @@
+{
+  "name": "ritual-claw-carnival-contracts",
+  "version": "1.0.0",
+  "description": "Smart contracts for Ritual Claw Carnival dApp",
+  "scripts": {
+    "compile": "npx hardhat compile",
+    "test": "npx hardhat test",
+    "deploy": "npx hardhat run scripts/deploy.ts --network ritual",
+    "deploy:local": "npx hardhat run scripts/deploy.ts --network hardhat"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "dotenv": "^16.4.5",
+    "hardhat": "^2.22.0"
+  }
+}
